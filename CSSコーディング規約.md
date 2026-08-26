@@ -39,7 +39,7 @@ stylesheets
    ∟ _mixin.scss
    ∟ _reset.scss
    ∟ _utility.scss
-∟ font ※ Webフォントを使う場合
+∟ font
 ∟ layout
    ∟ _layout.scss
 ∟ module
