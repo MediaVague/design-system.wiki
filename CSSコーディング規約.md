@@ -122,7 +122,7 @@ $breakpoints: (
 </form>
 
 <section class="result-container">
-  <ul class="article-list">
+  <ul class="result-container__article-list article-list">
     <li class="article-list__item">
       <h3 class="artcile-list__title">fuga</h3>
       <img class="artcile-list__thumb">
