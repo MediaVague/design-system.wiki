@@ -40,6 +40,8 @@ stylesheets
    ∟ _reset.scss
    ∟ _utility.scss
 ∟ font
+   ∟ _font_web.scss
+   ∟ _font_embed.scss
 ∟ layout
    ∟ _layout.scss
 ∟ module
